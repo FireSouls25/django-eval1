@@ -10,3 +10,6 @@ def nueva_solicitud(request):
     else:
         form = SolicitudForm()
     return render(request, 'solicitudes/nueva_solicitud.html', {'form': form})
+
+def solicitud_exito(request):
+    return render(request, 'solicitudes/exito.html')
