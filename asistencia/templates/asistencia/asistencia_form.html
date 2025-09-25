@@ -2,14 +2,86 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Nueva asistencia</title>
+    <title>Nueva Asistencia</title>
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: #f0f3f7;
+            margin: 0;
+        }
+        header {
+            background: #2980b9;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #3498db;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ecf0f1;
+        }
+        main {
+            max-width: 650px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #2980b9;
+            color: white;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #2471a3;
+        }
+    </style>
 </head>
 <body>
-    <h1>Registrar asistencia</h1>
-    <form method="post">
-        {% csrf_token %}
-        {{ form.as_p }}
-        <button type="submit">Guardar</button>
-    </form>
+    <header><h1>Registro de Asistencia</h1></header>
+    <nav>
+        <a href="/asistencia/nueva/">Asistencia</a>
+        <a href="/solicitudes/nueva/">Solicitudes</a>
+    </nav>
+    <main>
+        <h1>Nueva Asistencia</h1>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Guardar Asistencia</button>
+        </form>
+    </main>
 </body>
 </html>

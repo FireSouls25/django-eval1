@@ -2,12 +2,50 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Solicitud enviada</title>
+    <title>Solicitud registrada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4fff7;
+            margin: 0;
+        }
+        header {
+            background: #27ae60;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        main {
+            max-width: 600px;
+            margin: 50px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #27ae60;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            padding: 12px 20px;
+            background: #27ae60;
+            color: white;
+            border-radius: 8px;
+        }
+        a:hover {
+            background: #1e8449;
+        }
+    </style>
 </head>
 <body>
-    <h2>✅ Solicitud enviada con éxito</h2>
-    <p>Gracias por enviar tu solicitud. Nos pondremos en contacto pronto.</p>
-    <a href="{% url 'nueva_solicitud' %}">Registrar otra solicitud</a>
+    <header><h1>Solicitud Registrada ✅</h1></header>
+    <main>
+        <h1>La solicitud fue registrada con éxito.</h1>
+        <a href="/solicitudes/nueva/">Registrar otra solicitud</a>
+    </main>
 </body>
 </html>
-
